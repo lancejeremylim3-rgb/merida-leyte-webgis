@@ -1,0 +1,551 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Poblacion Coastal & Shapon River Outlet",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Low-lying coastal town proper prone to storm surge and river overflow"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.536,
+              10.911
+            ],
+            [
+              124.5405,
+              10.911
+            ],
+            [
+              124.5405,
+              10.9065
+            ],
+            [
+              124.536,
+              10.9065
+            ],
+            [
+              124.536,
+              10.911
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Puerto Bello Coastal Lowland",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "High susceptibility to coastal inundation and tidal surge along Camotes Sea"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.5475,
+              10.9015
+            ],
+            [
+              124.5535,
+              10.9015
+            ],
+            [
+              124.5535,
+              10.8965
+            ],
+            [
+              124.5475,
+              10.8965
+            ],
+            [
+              124.5475,
+              10.9015
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Libas Coastal & Creek Perimeter",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Frequent flooding during heavy monsoon rains combined with high tide"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.5275,
+              10.9145
+            ],
+            [
+              124.533,
+              10.9145
+            ],
+            [
+              124.533,
+              10.91
+            ],
+            [
+              124.5275,
+              10.91
+            ],
+            [
+              124.5275,
+              10.9145
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Casilda Lowland Agricultural Plain",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate sheet flooding and drainage accumulation during prolonged rainfall"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.539,
+              10.9165
+            ],
+            [
+              124.5445,
+              10.9165
+            ],
+            [
+              124.5445,
+              10.912
+            ],
+            [
+              124.539,
+              10.912
+            ],
+            [
+              124.539,
+              10.9165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Lamanoc Coastal Strip",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate coastal wave run-up and localized street ponding"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.518,
+              10.9205
+            ],
+            [
+              124.5235,
+              10.9205
+            ],
+            [
+              124.5235,
+              10.916
+            ],
+            [
+              124.518,
+              10.916
+            ],
+            [
+              124.518,
+              10.9205
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Calunangan Highway Drainage Corridor",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Minor surface runoff during intense downpours; recedes rapidly"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.5425,
+              10.9085
+            ],
+            [
+              124.5465,
+              10.9085
+            ],
+            [
+              124.5465,
+              10.9045
+            ],
+            [
+              124.5425,
+              10.9045
+            ],
+            [
+              124.5425,
+              10.9085
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Mat-e Upland Escarpment",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Steep hilly terrain susceptible to rain-induced landslides and soil saturation"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.5135,
+              10.9365
+            ],
+            [
+              124.519,
+              10.9365
+            ],
+            [
+              124.519,
+              10.9315
+            ],
+            [
+              124.5135,
+              10.9315
+            ],
+            [
+              124.5135,
+              10.9365
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Mahayag Steep Roadcut & Ridge",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Steep roadside cut slopes prone to rockfall and debris slides during typhoons"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.524,
+              10.941
+            ],
+            [
+              124.5295,
+              10.941
+            ],
+            [
+              124.5295,
+              10.936
+            ],
+            [
+              124.524,
+              10.936
+            ],
+            [
+              124.524,
+              10.941
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Canbantug Hillside Perimeter",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate slope instability along upland agricultural clearings"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.5335,
+              10.9325
+            ],
+            [
+              124.539,
+              10.9325
+            ],
+            [
+              124.539,
+              10.9275
+            ],
+            [
+              124.5335,
+              10.9275
+            ],
+            [
+              124.5335,
+              10.9325
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "San Isidro Foothill Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate landslide risk near tributary gullies during continuous rain"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.545,
+              10.928
+            ],
+            [
+              124.5505,
+              10.928
+            ],
+            [
+              124.5505,
+              10.923
+            ],
+            [
+              124.545,
+              10.923
+            ],
+            [
+              124.545,
+              10.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Libjo Rolling Terrain Corridor",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Gentle slopes with minor localized soil erosion potential"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.528,
+              10.923
+            ],
+            [
+              124.533,
+              10.923
+            ],
+            [
+              124.533,
+              10.9185
+            ],
+            [
+              124.528,
+              10.9185
+            ],
+            [
+              124.528,
+              10.923
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Benabaye Upland Slope",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Low slope susceptibility; monitor drainage ditches during storms"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.5495,
+              10.9175
+            ],
+            [
+              124.5545,
+              10.9175
+            ],
+            [
+              124.5545,
+              10.913
+            ],
+            [
+              124.5495,
+              10.913
+            ],
+            [
+              124.5495,
+              10.9175
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Merida Municipal Gymnasium & Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 800 persons; primary municipal shelter in Brgy. Poblacion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5382,
+          10.9102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Merida Central School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 600 persons; reinforced concrete classrooms in Poblacion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.537,
+          10.9118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "Merida Vocational School (MVS) Campus",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 1000 persons; elevated multi-building campus shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5345,
+          10.9148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Puerto Bello National High School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 700 persons; designated eastern barangay shelter"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5495,
+          10.9035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Libas Elementary School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 400 persons; elevated classroom shelter for western coastal residents"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.529,
+          10.9158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Casilda Covered Court & Barangay Hall",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Capacity: 350 persons; inland staging and evacuation facility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.541,
+          10.9175
+        ]
+      }
+    }
+  ]
+}

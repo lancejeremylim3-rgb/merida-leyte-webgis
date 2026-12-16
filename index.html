@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merida, Leyte Interactive Hazard & Evacuation WebGIS</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-title">
+      <h1>Merida, Leyte Interactive Hazard &amp; Evacuation WebGIS</h1>
+      <p>Municipal Disaster Risk Reduction &amp; Management (MDRRMO) Spatial Decision Support</p>
+    </div>
+    <div class="header-badge">Study Area: Merida, Leyte (WGS 84)</div>
+  </header>
+
+  <main class="workspace">
+    <aside class="sidebar">
+      <section class="panel">
+        <h2>Map Legend &amp; Risk Hierarchy</h2>
+        <p class="helper-text">
+          Click any hazard polygon or evacuation marker to inspect coordinates, risk level, and shelter capacity.
+        </p>
+        <ul class="legend-list">
+          <li>
+            <span class="swatch swatch-ref"></span>
+            <div>
+              <strong>MDRRMO Command Center</strong>
+              <small>Merida Municipal Hall (Reference Point)</small>
+            </div>
+          </li>
+          <li>
+            <span class="swatch swatch-poly-high"></span>
+            <div>
+              <strong>High Risk Zone (Polygon)</strong>
+              <small>Severe Flood / Surge or Steep Landslide</small>
+            </div>
+          </li>
+          <li>
+            <span class="swatch swatch-poly-moderate"></span>
+            <div>
+              <strong>Moderate Risk Zone (Polygon)</strong>
+              <small>Moderate Runoff or Slope Instability</small>
+            </div>
+          </li>
+          <li>
+            <span class="swatch swatch-poly-low"></span>
+            <div>
+              <strong>Low Risk Zone (Polygon)</strong>
+              <small>Minor Ponding or Gentle Slope Erosion</small>
+            </div>
+          </li>
+          <li>
+            <span class="swatch swatch-evac"></span>
+            <div>
+              <strong>Designated Evacuation Center (Point)</strong>
+              <small>Verified Municipal / Barangay Shelter</small>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Merida Dataset Summary</h2>
+        <ul class="stats-list">
+          <li><strong>Total Features:</strong> 18 Sites + 1 Reference Point</li>
+          <li><strong>Flood Hazard Zones:</strong> 6 Coastal &amp; Riverine Polygons</li>
+          <li><strong>Landslide Hazard Zones:</strong> 6 Upland Slope Polygons</li>
+          <li><strong>Evacuation Centers:</strong> 6 Designated Shelters</li>
+          <li><strong>CRS:</strong> WGS 84 (EPSG:4326)</li>
+        </ul>
+      </section>
+    </aside>
+
+    <section class="map-wrapper">
+      <div id="map" aria-label="Interactive Hazard and Evacuation Map of Merida, Leyte"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <span>Advanced ICT for Geodetic Engineering &bull; Merida, Leyte WebGIS</span>
+    <span>Basemaps: &copy; OpenStreetMap contributors &amp; Esri World Imagery</span>
+  </footer>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="script.js"></script>
+</body>
+</html>

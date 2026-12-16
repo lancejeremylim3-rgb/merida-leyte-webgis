@@ -1,0 +1,19 @@
+id,name,feature_type,risk_level,latitude,longitude,capacity_or_notes
+1,Poblacion Coastal & Shapon River Outlet,Flood,High,10.9088,124.5383,Low-lying coastal town proper prone to storm surge and river overflow
+2,Puerto Bello Coastal Lowland,Flood,High,10.899,124.5505,High susceptibility to coastal inundation and tidal surge along Camotes Sea
+3,Libas Coastal & Creek Perimeter,Flood,High,10.9123,124.5303,Frequent flooding during heavy monsoon rains combined with high tide
+4,Casilda Lowland Agricultural Plain,Flood,Moderate,10.9143,124.5418,Moderate sheet flooding and drainage accumulation during prolonged rainfall
+5,Lamanoc Coastal Strip,Flood,Moderate,10.9183,124.5208,Moderate coastal wave run-up and localized street ponding
+6,Calunangan Highway Drainage Corridor,Flood,Low,10.9065,124.5445,Minor surface runoff during intense downpours; recedes rapidly
+7,Mat-e Upland Escarpment,Landslide,High,10.934,124.5163,Steep hilly terrain susceptible to rain-induced landslides and soil saturation
+8,Mahayag Steep Roadcut & Ridge,Landslide,High,10.9385,124.5268,Steep roadside cut slopes prone to rockfall and debris slides during typhoons
+9,Canbantug Hillside Perimeter,Landslide,Moderate,10.93,124.5363,Moderate slope instability along upland agricultural clearings
+10,San Isidro Foothill Zone,Landslide,Moderate,10.9255,124.5478,Moderate landslide risk near tributary gullies during continuous rain
+11,Libjo Rolling Terrain Corridor,Landslide,Low,10.9208,124.5305,Gentle slopes with minor localized soil erosion potential
+12,Benabaye Upland Slope,Landslide,Low,10.9153,124.552,Low slope susceptibility; monitor drainage ditches during storms
+13,Merida Municipal Gymnasium & Evacuation Center,Evacuation Center,Safe,10.9102,124.5382,Capacity: 800 persons; primary municipal shelter in Brgy. Poblacion
+14,Merida Central School,Evacuation Center,Safe,10.9118,124.537,Capacity: 600 persons; reinforced concrete classrooms in Poblacion
+15,Merida Vocational School (MVS) Campus,Evacuation Center,Safe,10.9148,124.5345,Capacity: 1000 persons; elevated multi-building campus shelter
+16,Puerto Bello National High School,Evacuation Center,Safe,10.9035,124.5495,Capacity: 700 persons; designated eastern barangay shelter
+17,Libas Elementary School,Evacuation Center,Safe,10.9158,124.529,Capacity: 400 persons; elevated classroom shelter for western coastal residents
+18,Casilda Covered Court & Barangay Hall,Evacuation Center,Safe,10.9175,124.541,Capacity: 350 persons; inland staging and evacuation facility
