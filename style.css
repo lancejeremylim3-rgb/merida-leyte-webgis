@@ -251,3 +251,28 @@ body {
     text-align: center;
   }
 }
+/* Sidebar Data Sources & Download Links */
+.data-sources-footer {
+  margin-top: auto;
+  padding: 0.75rem 0.5rem 0.25rem;
+  text-align: center;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+}
+
+.data-sources-footer .download-links {
+  display: inline-block;
+  margin-left: 4px;
+}
+
+.data-sources-footer a {
+  color: var(--evac-safe);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.data-sources-footer a:hover {
+  text-decoration: underline;
+}
